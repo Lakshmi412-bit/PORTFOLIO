@@ -1,0 +1,17 @@
+/* Add space so content starts below fixed header */
+body {
+  padding-top: 80px; /* adjust based on header height */
+  min-height: 100vh; /* ensures body takes full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer at the bottom */
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #FFFFFF
+;
+  border-top: 1px solid #FFFFFF;
+  margin-top: auto; /* pushes footer to bottom */
+}

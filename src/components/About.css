@@ -1,0 +1,76 @@
+/* Academic Voyage Styling */
+.about-section {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  color: #ffffff;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #00e5e5; /* matches header / hero theme */
+}
+
+.section-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #d1e8ff; /* light blueish for readability */
+}
+
+
+.academic-voyage {
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.voyage-title {
+  font-size: 2rem;
+  color: #00e5e5;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.voyage-item {
+  margin-bottom: 25px;
+  padding: 20px 30px; /* subtle sea-blue background */
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  border-left: 4px solid #00e5e5;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.voyage-item:hover {
+  background: rgba(0, 128, 255, 0.25);
+  transform: translateX(8px);
+}
+
+.degree-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.institution-name {
+  font-size: 1.1rem;
+  margin-top: 6px;
+  color: #d1e8ff;
+}
+
+.year-cgpa {
+  font-size: 1rem;
+  color: #cce7ff;
+  margin-top: 4px;
+}
+
+/* Optional subtle animation (fade-in) */
+@keyframes fadeInVoyage {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.voyage-item {
+  animation: fadeInVoyage 0.8s ease forwards;
+}
